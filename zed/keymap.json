@@ -208,12 +208,6 @@
     }
   },
   {
-    "context": "Terminal",
-    "bindings": {
-      "ctrl-w": "pane::CloseActiveItem"
-    }
-  },
-  {
     "context": "ThreadsSidebar",
     "unbind": {
       "ctrl-g": "agents_sidebar::ToggleThreadHistory"
@@ -286,6 +280,56 @@
     "context": "Editor && multibuffer",
     "bindings": {
       "alt-enter": "editor::OpenExcerpts"
+    }
+  },
+
+  {
+    "bindings": {
+      "ctrl-alt-left": "workspace::ActivatePaneLeft",
+      "ctrl-alt-right": "workspace::ActivatePaneRight",
+      "ctrl-alt-up": "workspace::ActivatePaneUp",
+      "ctrl-alt-down": "workspace::ActivatePaneDown"
+    }
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "ctrl-k ctrl-up": "workspace::ActivatePaneUp"
+    }
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "ctrl-k ctrl-down": "workspace::ActivatePaneDown"
+    }
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "ctrl-k ctrl-left": "workspace::ActivatePaneLeft"
+    }
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "ctrl-k ctrl-right": "workspace::ActivatePaneRight"
+    }
+  },
+  {
+    "context": "Editor",
+    "unbind": {
+      "ctrl-shift-\\": "editor::MoveToEnclosingBracket"
+    }
+  },
+  {
+    "bindings": {
+      "ctrl-shift-\\": "pane::SplitDown"
+    }
+  },
+  {
+    "context": "Pane",
+    "unbind": {
+      "ctrl-k down": "pane::SplitDown"
     }
   }
 ]

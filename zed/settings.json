@@ -62,12 +62,13 @@
     "show_branch_name": false
   },
   "status_bar": {
-    "experimental.show": true,
+    "experimental.show": false,
     "cursor_position_button": true,
     "line_endings_button": false,
     "active_encoding_button": "disabled",
     "active_language_button": false
   },
+
   "toolbar": {
     "breadcrumbs": false,
     "quick_actions": false,
@@ -76,7 +77,8 @@
   },
   "tab_bar": {
     "show_nav_history_buttons": false,
-    "show_tab_bar_buttons": false
+    "show_tab_bar_buttons": false,
+    "show": true
   },
   "tabs": {
     "show_close_button": "hidden",
@@ -135,6 +137,9 @@
     "blinking": "on",
     "cursor_shape": "bar",
     "font_weight": 600,
+    "toolbar": {
+      "breadcrumbs": false
+    },
     "font_family": "JetBrainsMono NFM",
     "font_size": 18
   },
