@@ -1,5 +1,23 @@
 {
-  "disable_ai": true,
+  "cursor_animation": {
+    "enabled": true
+  },
+  "wsl_connections": [
+    {
+      "distro_name": "Ubuntu",
+      "user": null,
+      "projects": []
+    }
+  ],
+  "edit_predictions": {
+    "provider": "open_ai_compatible_api",
+    "open_ai_compatible_api": {
+      "api_url": "http://127.0.0.1:8012/v1/completions",
+      "model": "qwen2.5-coder-1.5b",
+      "prompt_format": "qwen"
+    }
+  },
+  "hover_popover_sticky": true,
   "buffer_line_height": {
     "custom": 1.59
   },
@@ -7,7 +25,7 @@
   "theme": {
     "mode": "dark",
     "light": "Gruvbox Light Soft",
-    "dark": "Gruvbox (blur)"
+    "dark": "Gruvbox"
   },
   "icon_theme": {
     "mode": "dark",
@@ -15,7 +33,7 @@
     "dark": "Catppuccin Frappé"
   },
   "ui_font_family": "JetBrains Mono",
-  "ui_font_size": 24,
+  "ui_font_size": 20,
   "ui_font_weight": 600,
   "buffer_font_family": "JetBrains Mono",
   "buffer_font_size": 20,
@@ -62,13 +80,12 @@
     "show_branch_name": false
   },
   "status_bar": {
-    "experimental.show": false,
+    "experimental.show": true,
     "cursor_position_button": true,
     "line_endings_button": false,
     "active_encoding_button": "disabled",
     "active_language_button": false
   },
-
   "toolbar": {
     "breadcrumbs": false,
     "quick_actions": false,
@@ -90,11 +107,12 @@
     "enabled": false
   },
   "project_panel": {
+    "hide_hidden": false,
     "dock": "left",
     "button": false,
     "scrollbar": {
       "horizontal_scroll": false,
-      "show": "never"
+      "show": "auto"
     },
     "default_width": 360.0,
     "sort_mode": "directories_first",
@@ -129,7 +147,10 @@
     "button": false
   },
   "agent": {
-    "sidebar_side": "left",
+    "threads_sidebar": {
+      "position": "left"
+    },
+    "default_profile": "ask",
     "button": false
   },
   "terminal": {
@@ -143,13 +164,10 @@
     "font_family": "JetBrainsMono NFM",
     "font_size": 18
   },
-  "edit_predictions": {
-    "provider": "zed"
-  },
   "prettier": {
     "enable": false
   },
-  "show_edit_predictions": false,
+  "show_edit_predictions": true,
   "auto_signature_help": false,
   "inline_code_actions": false,
   "completions": {
@@ -163,7 +181,12 @@
       "enabled": false
     }
   },
-  "file_scan_exclusions": [".git", "bun.lock", "pnpm-lock.yaml"],
+  "file_scan_exclusions": [
+    "bun.lock",
+    "pnpm-lock.yaml",
+    "Cargo.lock",
+    "go.sum"
+  ],
   "telemetry": {
     "diagnostics": false,
     "metrics": false

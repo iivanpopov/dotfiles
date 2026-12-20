@@ -7,9 +7,9 @@
       "name": "Gruvbox (blur)",
       "appearance": "dark",
       "style": {
-        "background": "#1d2021ad",
-        "title_bar.background": "#1d2021ad",
-        "status_bar.background": "#1d2021ad",
+        "background": "#1d2021dd",
+        "title_bar.background": "#1d2021dd",
+        "status_bar.background": "#1d2021dd",
 
         "background.appearance": "blurred",
 
