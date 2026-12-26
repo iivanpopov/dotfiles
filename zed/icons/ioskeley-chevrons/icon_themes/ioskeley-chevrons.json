@@ -1,0 +1,593 @@
+{
+  "$schema": "https://zed.dev/schema/icon_themes/v0.3.0.json",
+  "name": "Ioskeley Chevrons",
+  "author": "Ioskeley Mono Workbench",
+  "themes": [
+    {
+      "name": "Ioskeley Chevrons Dark",
+      "appearance": "dark",
+      "directory_icons": {
+        "collapsed": "./icons/chevron-right-dark.svg",
+        "expanded": "./icons/chevron-down-dark.svg"
+      },
+      "chevron_icons": {
+        "collapsed": "./icons/chevron-right-dark.svg",
+        "expanded": "./icons/chevron-down-dark.svg"
+      },
+      "named_directory_icons": {},
+      "file_stems": {},
+      "file_suffixes": {},
+      "file_icons": {
+        "astro": {
+          "path": "./icons/empty.svg"
+        },
+        "audio": {
+          "path": "./icons/empty.svg"
+        },
+        "ballerina": {
+          "path": "./icons/empty.svg"
+        },
+        "bicep": {
+          "path": "./icons/empty.svg"
+        },
+        "bun": {
+          "path": "./icons/empty.svg"
+        },
+        "c": {
+          "path": "./icons/empty.svg"
+        },
+        "cairo": {
+          "path": "./icons/empty.svg"
+        },
+        "code": {
+          "path": "./icons/empty.svg"
+        },
+        "coffeescript": {
+          "path": "./icons/empty.svg"
+        },
+        "cpp": {
+          "path": "./icons/empty.svg"
+        },
+        "crystal": {
+          "path": "./icons/empty.svg"
+        },
+        "csharp": {
+          "path": "./icons/empty.svg"
+        },
+        "csproj": {
+          "path": "./icons/empty.svg"
+        },
+        "css": {
+          "path": "./icons/empty.svg"
+        },
+        "cue": {
+          "path": "./icons/empty.svg"
+        },
+        "dart": {
+          "path": "./icons/empty.svg"
+        },
+        "default": {
+          "path": "./icons/empty.svg"
+        },
+        "diff": {
+          "path": "./icons/empty.svg"
+        },
+        "docker": {
+          "path": "./icons/empty.svg"
+        },
+        "document": {
+          "path": "./icons/empty.svg"
+        },
+        "editorconfig": {
+          "path": "./icons/empty.svg"
+        },
+        "elixir": {
+          "path": "./icons/empty.svg"
+        },
+        "elm": {
+          "path": "./icons/empty.svg"
+        },
+        "erlang": {
+          "path": "./icons/empty.svg"
+        },
+        "eslint": {
+          "path": "./icons/empty.svg"
+        },
+        "font": {
+          "path": "./icons/empty.svg"
+        },
+        "fsharp": {
+          "path": "./icons/empty.svg"
+        },
+        "fsproj": {
+          "path": "./icons/empty.svg"
+        },
+        "gitlab": {
+          "path": "./icons/empty.svg"
+        },
+        "gleam": {
+          "path": "./icons/empty.svg"
+        },
+        "go": {
+          "path": "./icons/empty.svg"
+        },
+        "graphql": {
+          "path": "./icons/empty.svg"
+        },
+        "haskell": {
+          "path": "./icons/empty.svg"
+        },
+        "hcl": {
+          "path": "./icons/empty.svg"
+        },
+        "helm": {
+          "path": "./icons/empty.svg"
+        },
+        "heroku": {
+          "path": "./icons/empty.svg"
+        },
+        "html": {
+          "path": "./icons/empty.svg"
+        },
+        "image": {
+          "path": "./icons/empty.svg"
+        },
+        "ipynb": {
+          "path": "./icons/empty.svg"
+        },
+        "java": {
+          "path": "./icons/empty.svg"
+        },
+        "javascript": {
+          "path": "./icons/empty.svg"
+        },
+        "json": {
+          "path": "./icons/empty.svg"
+        },
+        "julia": {
+          "path": "./icons/empty.svg"
+        },
+        "kdl": {
+          "path": "./icons/empty.svg"
+        },
+        "kotlin": {
+          "path": "./icons/empty.svg"
+        },
+        "lock": {
+          "path": "./icons/empty.svg"
+        },
+        "log": {
+          "path": "./icons/empty.svg"
+        },
+        "lua": {
+          "path": "./icons/empty.svg"
+        },
+        "luau": {
+          "path": "./icons/empty.svg"
+        },
+        "markdown": {
+          "path": "./icons/empty.svg"
+        },
+        "metal": {
+          "path": "./icons/empty.svg"
+        },
+        "nim": {
+          "path": "./icons/empty.svg"
+        },
+        "nix": {
+          "path": "./icons/empty.svg"
+        },
+        "ocaml": {
+          "path": "./icons/empty.svg"
+        },
+        "odin": {
+          "path": "./icons/empty.svg"
+        },
+        "phoenix": {
+          "path": "./icons/empty.svg"
+        },
+        "php": {
+          "path": "./icons/empty.svg"
+        },
+        "prettier": {
+          "path": "./icons/empty.svg"
+        },
+        "prisma": {
+          "path": "./icons/empty.svg"
+        },
+        "puppet": {
+          "path": "./icons/empty.svg"
+        },
+        "python": {
+          "path": "./icons/empty.svg"
+        },
+        "r": {
+          "path": "./icons/empty.svg"
+        },
+        "react": {
+          "path": "./icons/empty.svg"
+        },
+        "roc": {
+          "path": "./icons/empty.svg"
+        },
+        "ruby": {
+          "path": "./icons/empty.svg"
+        },
+        "rust": {
+          "path": "./icons/empty.svg"
+        },
+        "sass": {
+          "path": "./icons/empty.svg"
+        },
+        "scala": {
+          "path": "./icons/empty.svg"
+        },
+        "settings": {
+          "path": "./icons/empty.svg"
+        },
+        "solidity": {
+          "path": "./icons/empty.svg"
+        },
+        "storage": {
+          "path": "./icons/empty.svg"
+        },
+        "stylelint": {
+          "path": "./icons/empty.svg"
+        },
+        "surrealql": {
+          "path": "./icons/empty.svg"
+        },
+        "svelte": {
+          "path": "./icons/empty.svg"
+        },
+        "swift": {
+          "path": "./icons/empty.svg"
+        },
+        "tcl": {
+          "path": "./icons/empty.svg"
+        },
+        "template": {
+          "path": "./icons/empty.svg"
+        },
+        "terminal": {
+          "path": "./icons/empty.svg"
+        },
+        "terraform": {
+          "path": "./icons/empty.svg"
+        },
+        "toml": {
+          "path": "./icons/empty.svg"
+        },
+        "typescript": {
+          "path": "./icons/empty.svg"
+        },
+        "v": {
+          "path": "./icons/empty.svg"
+        },
+        "vbproj": {
+          "path": "./icons/empty.svg"
+        },
+        "vcs": {
+          "path": "./icons/empty.svg"
+        },
+        "video": {
+          "path": "./icons/empty.svg"
+        },
+        "vs_sln": {
+          "path": "./icons/empty.svg"
+        },
+        "vs_suo": {
+          "path": "./icons/empty.svg"
+        },
+        "vue": {
+          "path": "./icons/empty.svg"
+        },
+        "vyper": {
+          "path": "./icons/empty.svg"
+        },
+        "wgsl": {
+          "path": "./icons/empty.svg"
+        },
+        "yaml": {
+          "path": "./icons/empty.svg"
+        },
+        "zig": {
+          "path": "./icons/empty.svg"
+        }
+      }
+    },
+    {
+      "name": "Ioskeley Chevrons Light",
+      "appearance": "light",
+      "directory_icons": {
+        "collapsed": "./icons/chevron-right-light.svg",
+        "expanded": "./icons/chevron-down-light.svg"
+      },
+      "chevron_icons": {
+        "collapsed": "./icons/chevron-right-light.svg",
+        "expanded": "./icons/chevron-down-light.svg"
+      },
+      "named_directory_icons": {},
+      "file_stems": {},
+      "file_suffixes": {},
+      "file_icons": {
+        "astro": {
+          "path": "./icons/empty.svg"
+        },
+        "audio": {
+          "path": "./icons/empty.svg"
+        },
+        "ballerina": {
+          "path": "./icons/empty.svg"
+        },
+        "bicep": {
+          "path": "./icons/empty.svg"
+        },
+        "bun": {
+          "path": "./icons/empty.svg"
+        },
+        "c": {
+          "path": "./icons/empty.svg"
+        },
+        "cairo": {
+          "path": "./icons/empty.svg"
+        },
+        "code": {
+          "path": "./icons/empty.svg"
+        },
+        "coffeescript": {
+          "path": "./icons/empty.svg"
+        },
+        "cpp": {
+          "path": "./icons/empty.svg"
+        },
+        "crystal": {
+          "path": "./icons/empty.svg"
+        },
+        "csharp": {
+          "path": "./icons/empty.svg"
+        },
+        "csproj": {
+          "path": "./icons/empty.svg"
+        },
+        "css": {
+          "path": "./icons/empty.svg"
+        },
+        "cue": {
+          "path": "./icons/empty.svg"
+        },
+        "dart": {
+          "path": "./icons/empty.svg"
+        },
+        "default": {
+          "path": "./icons/empty.svg"
+        },
+        "diff": {
+          "path": "./icons/empty.svg"
+        },
+        "docker": {
+          "path": "./icons/empty.svg"
+        },
+        "document": {
+          "path": "./icons/empty.svg"
+        },
+        "editorconfig": {
+          "path": "./icons/empty.svg"
+        },
+        "elixir": {
+          "path": "./icons/empty.svg"
+        },
+        "elm": {
+          "path": "./icons/empty.svg"
+        },
+        "erlang": {
+          "path": "./icons/empty.svg"
+        },
+        "eslint": {
+          "path": "./icons/empty.svg"
+        },
+        "font": {
+          "path": "./icons/empty.svg"
+        },
+        "fsharp": {
+          "path": "./icons/empty.svg"
+        },
+        "fsproj": {
+          "path": "./icons/empty.svg"
+        },
+        "gitlab": {
+          "path": "./icons/empty.svg"
+        },
+        "gleam": {
+          "path": "./icons/empty.svg"
+        },
+        "go": {
+          "path": "./icons/empty.svg"
+        },
+        "graphql": {
+          "path": "./icons/empty.svg"
+        },
+        "haskell": {
+          "path": "./icons/empty.svg"
+        },
+        "hcl": {
+          "path": "./icons/empty.svg"
+        },
+        "helm": {
+          "path": "./icons/empty.svg"
+        },
+        "heroku": {
+          "path": "./icons/empty.svg"
+        },
+        "html": {
+          "path": "./icons/empty.svg"
+        },
+        "image": {
+          "path": "./icons/empty.svg"
+        },
+        "ipynb": {
+          "path": "./icons/empty.svg"
+        },
+        "java": {
+          "path": "./icons/empty.svg"
+        },
+        "javascript": {
+          "path": "./icons/empty.svg"
+        },
+        "json": {
+          "path": "./icons/empty.svg"
+        },
+        "julia": {
+          "path": "./icons/empty.svg"
+        },
+        "kdl": {
+          "path": "./icons/empty.svg"
+        },
+        "kotlin": {
+          "path": "./icons/empty.svg"
+        },
+        "lock": {
+          "path": "./icons/empty.svg"
+        },
+        "log": {
+          "path": "./icons/empty.svg"
+        },
+        "lua": {
+          "path": "./icons/empty.svg"
+        },
+        "luau": {
+          "path": "./icons/empty.svg"
+        },
+        "markdown": {
+          "path": "./icons/empty.svg"
+        },
+        "metal": {
+          "path": "./icons/empty.svg"
+        },
+        "nim": {
+          "path": "./icons/empty.svg"
+        },
+        "nix": {
+          "path": "./icons/empty.svg"
+        },
+        "ocaml": {
+          "path": "./icons/empty.svg"
+        },
+        "odin": {
+          "path": "./icons/empty.svg"
+        },
+        "phoenix": {
+          "path": "./icons/empty.svg"
+        },
+        "php": {
+          "path": "./icons/empty.svg"
+        },
+        "prettier": {
+          "path": "./icons/empty.svg"
+        },
+        "prisma": {
+          "path": "./icons/empty.svg"
+        },
+        "puppet": {
+          "path": "./icons/empty.svg"
+        },
+        "python": {
+          "path": "./icons/empty.svg"
+        },
+        "r": {
+          "path": "./icons/empty.svg"
+        },
+        "react": {
+          "path": "./icons/empty.svg"
+        },
+        "roc": {
+          "path": "./icons/empty.svg"
+        },
+        "ruby": {
+          "path": "./icons/empty.svg"
+        },
+        "rust": {
+          "path": "./icons/empty.svg"
+        },
+        "sass": {
+          "path": "./icons/empty.svg"
+        },
+        "scala": {
+          "path": "./icons/empty.svg"
+        },
+        "settings": {
+          "path": "./icons/empty.svg"
+        },
+        "solidity": {
+          "path": "./icons/empty.svg"
+        },
+        "storage": {
+          "path": "./icons/empty.svg"
+        },
+        "stylelint": {
+          "path": "./icons/empty.svg"
+        },
+        "surrealql": {
+          "path": "./icons/empty.svg"
+        },
+        "svelte": {
+          "path": "./icons/empty.svg"
+        },
+        "swift": {
+          "path": "./icons/empty.svg"
+        },
+        "tcl": {
+          "path": "./icons/empty.svg"
+        },
+        "template": {
+          "path": "./icons/empty.svg"
+        },
+        "terminal": {
+          "path": "./icons/empty.svg"
+        },
+        "terraform": {
+          "path": "./icons/empty.svg"
+        },
+        "toml": {
+          "path": "./icons/empty.svg"
+        },
+        "typescript": {
+          "path": "./icons/empty.svg"
+        },
+        "v": {
+          "path": "./icons/empty.svg"
+        },
+        "vbproj": {
+          "path": "./icons/empty.svg"
+        },
+        "vcs": {
+          "path": "./icons/empty.svg"
+        },
+        "video": {
+          "path": "./icons/empty.svg"
+        },
+        "vs_sln": {
+          "path": "./icons/empty.svg"
+        },
+        "vs_suo": {
+          "path": "./icons/empty.svg"
+        },
+        "vue": {
+          "path": "./icons/empty.svg"
+        },
+        "vyper": {
+          "path": "./icons/empty.svg"
+        },
+        "wgsl": {
+          "path": "./icons/empty.svg"
+        },
+        "yaml": {
+          "path": "./icons/empty.svg"
+        },
+        "zig": {
+          "path": "./icons/empty.svg"
+        }
+      }
+    }
+  ]
+}

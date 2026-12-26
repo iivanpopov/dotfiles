@@ -1,0 +1,279 @@
+/* IoskeleyMono Workbench look for VS Code — EXACT 20/13 (1.538x) proportions */
+/* Scaled mathematically from ahatem.github.io/IoskeleyMono/css/main.css:      */
+/*   editor: 13px -> 20px | explorer/term/tabs: 12px -> 18px                   */
+/*   title/status: 11px -> 17px | panel tabs: 10.5px -> 16px | labels: 10px -> 15px */
+/*   sidebar: 216px -> 332px | indent/pad: 14px -> 22px                        */
+/* Theme-aware via --vscode-* tokens. Keeps Outline/Timeline/root hidden.      */
+
+:root {
+  --im-canvas: var(--vscode-editor-background, #1d2021);
+  --im-surface: var(--vscode-tab-activeBackground, #282828);
+  --im-rule: var(--vscode-panel-border, #3c3836);
+  --im-dim: var(--vscode-editorLineNumber-foreground, #665c54);
+  --im-grammar: var(--vscode-tab-inactiveForeground, #928374);
+  --im-secondary: var(--vscode-sideBar-foreground, #a89984);
+  --im-primary: var(--vscode-editor-foreground, #ebdbb2);
+  --im-selection: var(--vscode-list-activeSelectionBackground, #3c3836);
+  --im-font: "Ioskeley Mono", ui-monospace, monospace;
+}
+
+/* Force Ioskeley Mono across the entire workbench chrome (preserve codicons!) */
+.monaco-workbench,
+.monaco-workbench .part,
+.monaco-workbench .titlebar-container,
+.monaco-workbench .window-title,
+.monaco-workbench .tabs-container .tab,
+.monaco-workbench .pane-header,
+.monaco-workbench .monaco-list-row,
+.monaco-workbench .composite.title,
+.monaco-workbench .statusbar,
+.monaco-workbench .quick-input-widget,
+.monaco-workbench .monaco-menu,
+.monaco-workbench .monaco-hover,
+.monaco-workbench .suggest-widget,
+.monaco-workbench .panel-switcher-container .action-label {
+  font-family: var(--im-font) !important;
+  font-weight: 500 !important;
+}
+
+.monaco-workbench .codicon,
+.monaco-workbench [class*="codicon-"] {
+  font-family: "codicon" !important;
+  font-weight: normal !important;
+}
+
+/* Flat, sharp edge-to-edge grid everywhere (kill any floating-card rounding/margins) */
+.monaco-workbench.floating-panels .part,
+.monaco-workbench.floating-panels .part.editor > .content,
+.monaco-workbench.floating-panels .part.sidebar,
+.monaco-workbench.floating-panels .part.panel,
+.monaco-workbench.floating-panels .part.auxiliarybar {
+  margin: 0 !important;
+  border-radius: 0 !important;
+}
+
+.monaco-workbench .monaco-inputbox,
+.monaco-workbench .monaco-button,
+.monaco-workbench .quick-input-widget,
+.monaco-workbench .monaco-menu,
+.monaco-workbench .suggest-widget,
+.monaco-workbench .monaco-hover,
+.monaco-workbench .monaco-editor .selected-text,
+.monaco-workbench .notifications-toasts .notification-toast {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Title bar: 11px -> 17px, height 33px -> 50px, pad 14px -> 22px */
+.monaco-workbench .part.titlebar {
+  border-bottom: 1px solid var(--im-rule) !important;
+  background-color: var(--im-canvas) !important;
+  height: 50px !important;
+  min-height: 50px !important;
+}
+
+.monaco-workbench .part.titlebar .titlebar-container {
+  height: 50px !important;
+}
+
+.monaco-workbench .part.titlebar .window-title {
+  font-size: 17px !important;
+  line-height: 50px !important;
+  color: var(--im-secondary) !important;
+  letter-spacing: 0 !important;
+}
+
+/* Sidebar: width 216px -> 332px, Explorer ONLY */
+.monaco-workbench .part.sidebar {
+  border-right: 1px solid var(--im-rule) !important;
+  background-color: var(--im-canvas) !important;
+}
+
+/* EXPLORER header: 10px -> 15px, tracking 0.14em, height ~46px, pad 22px */
+.monaco-workbench .part.sidebar > .title {
+  background-color: var(--im-canvas) !important;
+  border-bottom: 1px solid var(--im-rule) !important;
+  height: 46px !important;
+  line-height: 46px !important;
+  padding: 0 22px !important;
+}
+
+.monaco-workbench .part.sidebar > .title .title-label h2 {
+  font-family: var(--im-font) !important;
+  font-size: 15px !important;
+  letter-spacing: 0.14em !important;
+  text-transform: uppercase !important;
+  color: var(--im-grammar) !important;
+  font-weight: 500 !important;
+}
+
+/* Hide root folder pane header (e.g. DEMO-RELAY) so tree starts immediately with src/ */
+.monaco-workbench .part.sidebar .pane:has(> .pane-header[aria-label*="Explorer Section"]) > .pane-header,
+.monaco-workbench .part.sidebar .split-view-view:first-child > .pane > .pane-header {
+  display: none !important;
+}
+
+/* Hide Outline & Timeline panes completely (including their split-view containers) */
+.monaco-workbench .part.sidebar .split-view-view:has(> .pane > .pane-header[aria-label^="Outline"]),
+.monaco-workbench .part.sidebar .split-view-view:has(> .pane > .pane-header[aria-label^="Timeline"]),
+.monaco-workbench .part.sidebar .pane:has(> .pane-header[aria-label^="Outline"]),
+.monaco-workbench .part.sidebar .pane:has(> .pane-header[aria-label^="Timeline"]) {
+  display: none !important;
+}
+
+.monaco-workbench .part.sidebar .split-view-view:first-child {
+  height: 100% !important;
+  top: 0 !important;
+}
+
+.monaco-workbench .part.sidebar .pane > .pane-header .codicon-chevron-down,
+.monaco-workbench .part.sidebar .pane > .pane-header .codicon-chevron-right {
+  display: none !important;
+}
+
+/* Explorer rows: 12px -> 18px, line-height 1.5 -> 28px */
+.monaco-workbench .part.sidebar .monaco-list-row {
+  font-size: 18px !important;
+  line-height: 28px !important;
+  color: var(--im-secondary) !important;
+}
+
+.monaco-workbench .part.sidebar .monaco-list-row.selected,
+.monaco-workbench .part.sidebar .monaco-list-row.focused.selected {
+  background-color: var(--im-selection) !important;
+  color: var(--im-primary) !important;
+  outline: none !important;
+}
+
+.monaco-workbench .part.sidebar .monaco-list-row:hover:not(.selected) {
+  background-color: var(--vscode-list-hoverBackground, #282828) !important;
+}
+
+.monaco-workbench .part.sidebar .monaco-icon-label .monaco-decoration-badge {
+  font-family: var(--im-font) !important;
+  font-size: 15px !important;
+  color: var(--im-grammar) !important;
+}
+
+/* Tabs: 12px -> 18px, height 33px -> 50px, padding 0 14px -> 0 22px */
+.monaco-workbench .part.editor > .content .editor-group-container > .title {
+  background-color: var(--im-canvas) !important;
+  border-bottom: 1px solid var(--im-rule) !important;
+  --editor-group-tab-height: 50px !important;
+  min-height: 50px !important;
+  height: 50px !important;
+}
+
+.monaco-workbench .tabs-container {
+  height: 50px !important;
+}
+
+.monaco-workbench .tabs-container > .tab {
+  background-color: var(--im-canvas) !important;
+  border-right: 1px solid var(--im-rule) !important;
+  border-bottom: none !important;
+  border-top: none !important;
+  height: 50px !important;
+  line-height: 50px !important;
+  padding: 0 22px !important;
+  font-size: 18px !important;
+  color: var(--im-grammar) !important;
+}
+
+.monaco-workbench .tabs-container > .tab.active {
+  background-color: var(--im-surface) !important;
+  color: var(--im-primary) !important;
+  box-shadow: inset 0 1px 0 var(--im-primary) !important;
+}
+
+.monaco-workbench .tabs-container > .tab .tab-label a,
+.monaco-workbench .tabs-container > .tab .label-name {
+  font-family: var(--im-font) !important;
+  font-size: 18px !important;
+}
+
+/* Split editor dividers */
+.monaco-workbench .monaco-split-view2 > .sash-container > .monaco-sash {
+  background-color: transparent !important;
+}
+
+.monaco-workbench .monaco-split-view2 > .sash-container > .monaco-sash:hover,
+.monaco-workbench .monaco-split-view2 > .sash-container > .monaco-sash.active {
+  background-color: var(--im-primary) !important;
+}
+
+/* Bottom panel: 10.5px -> 16px, tracking 0.08em, height ~46px, gap 22px -> 34px */
+.monaco-workbench .part.panel {
+  border-top: 1px solid var(--im-rule) !important;
+  background-color: var(--im-canvas) !important;
+}
+
+.monaco-workbench .part.panel > .title {
+  border-bottom: 1px solid var(--im-rule) !important;
+  height: 46px !important;
+  padding: 0 22px !important;
+}
+
+.monaco-workbench .part.panel .composite-bar .action-item {
+  margin-right: 34px !important;
+}
+
+.monaco-workbench .part.panel .composite-bar .action-item .action-label {
+  font-size: 16px !important;
+  line-height: 46px !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  color: var(--im-grammar) !important;
+  font-weight: 500 !important;
+}
+
+.monaco-workbench .part.panel .composite-bar .action-item.checked .action-label {
+  color: var(--im-primary) !important;
+  box-shadow: inset 0 -1px 0 var(--im-primary) !important;
+}
+
+.monaco-workbench .part.panel .composite-bar .action-item.checked .active-item-indicator {
+  display: none !important;
+}
+
+/* Status bar: 11px -> 17px, height 27px -> 40px, pad 0 22px */
+.monaco-workbench .part.statusbar {
+  border-top: 1px solid var(--im-rule) !important;
+  background-color: var(--im-canvas) !important;
+  color: var(--im-grammar) !important;
+  height: 40px !important;
+  line-height: 40px !important;
+  font-size: 17px !important;
+  padding: 0 10px !important;
+}
+
+.monaco-workbench .part.statusbar .statusbar-item > .statusbar-item-label {
+  line-height: 40px !important;
+  font-size: 17px !important;
+  padding: 0 10px !important;
+}
+
+.monaco-workbench .part.statusbar .statusbar-item > .statusbar-item-label:hover {
+  background-color: var(--im-surface) !important;
+  color: var(--im-primary) !important;
+}
+
+/* Keep scrollbars razor-thin and flat */
+.monaco-workbench .scrollbar .slider {
+  border-radius: 0 !important;
+}
+
+/* Clean subtle empty editor background */
+.monaco-workbench .part.editor > .content .editor-group-container.empty {
+  background-color: var(--im-canvas) !important;
+}
+
+/* Line numbers slightly lighter weight for editorial contrast */
+.monaco-workbench .monaco-editor .line-numbers {
+  font-weight: 400 !important;
+  color: var(--im-dim) !important;
+}
+
+.monaco-workbench .monaco-editor .line-numbers.active-line-number {
+  color: var(--im-primary) !important;
+}

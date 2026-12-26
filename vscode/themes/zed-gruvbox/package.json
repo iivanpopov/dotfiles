@@ -1,0 +1,22 @@
+{
+  "name": "zed-gruvbox",
+  "displayName": "Zed Gruvbox",
+  "description": "Direct port of the local Zed Gruvbox theme with crisp workbench dividers matching the IoskeleyMono workbench.",
+  "version": "1.0.0",
+  "publisher": "local",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Zed Gruvbox",
+        "uiTheme": "vs-dark",
+        "path": "./themes/gruvbox-color-theme.json"
+      }
+    ]
+  }
+}

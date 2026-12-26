@@ -1,0 +1,14 @@
+{
+  "hidesExplorerArrows": true,
+  "showLanguageModeIcons": false,
+  "iconDefinitions": {
+    "empty": { "iconPath": "../icons/empty.svg" },
+    "folder": { "iconPath": "../icons/chevron-right-light.svg" },
+    "folderOpen": { "iconPath": "../icons/chevron-down-light.svg" }
+  },
+  "file": "empty",
+  "folder": "folder",
+  "folderExpanded": "folderOpen",
+  "rootFolder": "folder",
+  "rootFolderExpanded": "folderOpen"
+}

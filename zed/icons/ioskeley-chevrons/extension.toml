@@ -1,0 +1,20 @@
+id = "ioskeley-chevrons"
+name = "Ioskeley Chevrons"
+version = "1.0.0"
+schema_version = 1
+description = "Minimalist triangle chevron icons matching the Ioskeley Mono workbench showcase (no file icons)."
+authors = ["local"]
+themes = []
+icon_themes = ["icon_themes/ioskeley-chevrons.json"]
+languages = []
+capabilities = []
+
+[lib]
+
+[grammars]
+
+[language_servers]
+
+[context_servers]
+
+[slash_commands]

@@ -1,0 +1,27 @@
+{
+  "name": "ioskeley-mono-theme",
+  "displayName": "Ioskeley Mono",
+  "description": "Exact monochrome Dark and Light themes from the Ioskeley Mono workbench showcase.",
+  "version": "1.0.0",
+  "publisher": "local",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Ioskeley Mono Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ioskeley-dark-color-theme.json"
+      },
+      {
+        "label": "Ioskeley Mono Light",
+        "uiTheme": "vs",
+        "path": "./themes/ioskeley-light-color-theme.json"
+      }
+    ]
+  }
+}
